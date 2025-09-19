@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holii, mi Amor❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-image: url('img/Menu.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #333;
+            min-height: 100vh;
+            position: relative;
+        }
+        
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.39);
+            z-index: -1;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 30px 0;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            color: #D4AF37;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #000000;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .options-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        
+        .option-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .option-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .option-image {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .option-content {
+            padding: 20px;
+        }
+        
+        .option-title {
+            font-size: 1.4rem;
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+        
+        .option-description {
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: #D4AF37;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+        
+        .btn:hover {
+            background-color: #C19B30;
+        }
+        
+        .code-section {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+        }
+        
+        .code-section h2 {
+            color: #D4AF37;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .code-instructions {
+            background-color: #FFF9E6;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 4px solid #D4AF37;
+        }
+        
+        .code-instructions h3 {
+            color: #D4AF37;
+            margin-bottom: 8px;
+        }
+        
+        .code-instructions ol {
+            padding-left: 20px;
+        }
+        
+        .code-instructions li {
+            margin-bottom: 5px;
+        }
+        
+        .code-block {
+            background-color: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            font-family: monospace;
+            line-height: 1.5;
+            margin: 15px 0;
+        }
+        
+        .code-comment {
+            color: #75715e;
+        }
+        
+        .code-selector {
+            color: #a6e22e;
+        }
+        
+        .code-property {
+            color: #66d9ef;
+        }
+        
+        .code-value {
+            color: #ae81ff;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .options-container {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Holii mi Amor ❤️</h1>
+            <p class="subtitle">Te doy la bienvenida a este pequeño de datelle que prepare para ti. Selecciona entre estas opciones llenas de amor y alegría.</p>
+        </header>
+        
+        <div class="options-container">
+            <div class="option-card">
+                <div class="option-image" style="background-image: url('https://www.silosdelcinca.com/wp-content/uploads/Cultivo-del-girasol.png');"></div>
+                <div class="option-content">
+                    <h3 class="option-title">Girasoles</h3>
+                    <p class="option-description">Representas una búsqueda constante de luz y crecimiento. Eres un recordatorio vivo de que siempre hay motivos para buscar la claridad y elevarse con determinación 🌻</p>
+                    <a href="Girasol.html" class="btn">Seleccionar</a>
+                </div>
+            </div>
+            
+            <div class="option-card">
+                <div class="option-image" style="background-image: url('https://www.mexicodesconocido.com.mx/wp-content/uploads/2023/02/Depositphotos_23317556_L.jpg');"></div>
+                <div class="option-content">
+                    <h3 class="option-title">Tulipanes</h3>
+                    <p class="option-description">Simbolizas nuevos comienzos y afecto genuino, recordando que, incluso en la delicadeza, hay una fuerza sutil que inspira confianza y admiración🌷</p>
+                    <a href="Tulipanes.html" class="btn">Seleccionar</a>
+                </div>
+            </div>
+            
+            <div class="option-card">
+                <div class="option-image" style="background-image: url('https://pbs.twimg.com/media/BE1SrxWCUAAu3J6.jpg');"></div>
+                <div class="option-content">
+                    <h3 class="option-title">Margarita</h3>
+                    <p class="option-description">Tu esencia transmite verdad y lealtad discreta, así como esa luz serena que ilumina a quienes tienen el privilegio de conocerte 🌼</p>
+                    <a href="Margarita.html" class="btn">Seleccionar</a>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    
+    <footer>
+        <p>Hecho con ❤️ para mi novia - © 2023</p>
+    </footer>
+</body>
+</html>
